@@ -1,13 +1,14 @@
 gText_Birch_Welcome::
-	.string "Hi! Sorry to keep you waiting!\p"
-	.string "Welcome to the world of POKéMON!\p"
-	.string "My name is BIRCH.\p"
-	.string "But everyone calls me the POKéMON\n"
-	.string "PROFESSOR.\p"
+	.string "You thought it was Birch?\p"
+	.string "NO!\p"
+	.string "IT'S ME! PETREL!\p"
+	.string "But everyone calls me the right hand man\n"
+	.string "of the BOSS!\p"
 	.string "$"
 
 gText_Birch_Pokemon::
-	.string "This is what we call a “POKéMON.”\p"
+	.string "This is what we call a WEAPON...\n"
+	.string "a TOOL...\p"
 	.string "\n"
 	.string "$"
 
